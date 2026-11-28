@@ -9,10 +9,18 @@ android {
 
     defaultConfig {
         applicationId = "com.example.lab14"
-        minSdk = 26
+        minSdk = 21
         targetSdk = 34
         versionCode = 1
         versionName = "1.0"
+    }
+
+    // Firma v1 + v2 para que el APK también se instale en emuladores/versiones antiguas
+    signingConfigs {
+        getByName("debug") {
+            isV1SigningEnabled = true
+            isV2SigningEnabled = true
+        }
     }
 
     compileOptions {
