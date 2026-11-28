@@ -1,4 +1,5 @@
 <resources>
     <string name="app_name">Lab14 Widgets</string>
-    <string name="widget_description">Widget simple del laboratorio 14 con el botón Página Principal.</string>
+    <string name="widget_description">Widget del laboratorio 14 con los botones Home y Work.</string>
+    <string name="work_title">Work</string>
 </resources>

@@ -18,6 +18,11 @@
             </intent-filter>
         </activity>
 
+        <activity
+            android:name=".WorkActivity"
+            android:exported="false"
+            android:label="@string/work_title" />
+
         <receiver
             android:name=".SimpleWidget"
             android:exported="true">
