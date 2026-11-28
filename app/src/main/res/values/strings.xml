@@ -1,3 +1,4 @@
 <resources>
     <string name="app_name">Lab14 Widgets</string>
+    <string name="widget_description">Widget simple del laboratorio 14 con el botón Página Principal.</string>
 </resources>
